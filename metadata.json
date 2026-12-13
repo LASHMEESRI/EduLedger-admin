@@ -1,0 +1,6 @@
+{
+  "name": "EduLedger LBMS Admin",
+  "description": "Learning-Based Management System (LBMS) Phase 1 Admin Management Portal for courses, students, staff, fees, attendance, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
